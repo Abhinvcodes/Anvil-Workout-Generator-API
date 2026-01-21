@@ -1,0 +1,18 @@
+{
+    "id": 1,
+    "name": "push day",
+    "muscleGroups": [
+        "Chest",
+        "Triceps"
+    ],
+    "equipment": [
+        "Bodyweight",
+        "dumbell"
+    ],
+    "exercise": [
+        "pushups",
+        "tricep dips",
+        "cable flys"
+    ],
+    "numOfExercises": 3
+}

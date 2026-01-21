@@ -1,25 +1,25 @@
 #to run: python test_api.py
+#GET workout data using muscle groups
+#run algo to generate workout
+#post workout
 import requests
 
 # The URL of your local FastAPI server
-url = "http://127.0.0.1:8000/generate-workout"
+url = "https://anvil-production-d229.up.railway.app/exercise"
 
-# This is the JSON object you are sending
+# This is the JSON object i'll be receiving after get req from springboot
 data_to_send = {
-    "muscleGroups": [
-        "quads",
-        "biceps",
-        "triceps"
-    ],
+    "name": "pull-up",
+    "muscleGroup": "Back",
     "equipment": [
-        "Pull-Up Bar"
+      "pullup-bar"
     ],
-    "exercises": "6"
-
+    "difficulty": 4,
+    "imageUrl": "https://example.com/dips.png"
 }
 
 # Sending the POST request
-response = requests.post(url, json=data_to_send)
+response = requests.post(url,data=data_to_send)
 
 # Printing the JSON object you got back
 print("Status Code:", response.status_code)
