@@ -1,23 +1,17 @@
 #to run: python test_api.py
-
+#test the listener hook
 import requests
 
 # The URL of your local FastAPI server
-url = "https://anvil-production-d229.up.railway.app/exercise"
+url = "http://localhost:8000/hook"
 
-# This is the JSON object i'll be receiving after get req from springboot
-data_to_send = {
-    "name": "push-ups",
-    "muscleGroup": "chest",
-    "equipment": [
-      "pull-up bar"
-    ],
-    "difficulty": 4,
-    "imageUrl": "https://example.com/dips.png"
+#This is the JSON object i'll be receiving from springboot backend
+payload = {
+    "muscleGroups": ["quads","chest","back"]
 }
 
 # Sending the POST request
-response = requests.post(url,data=data_to_send)
+response = requests.post(url,json=payload)
 
 # Printing the JSON object you got back
 print("Status Code:", response.status_code)
