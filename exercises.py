@@ -3,7 +3,7 @@ exercises = [
     {"name": "leg press", "muscleGroup": "quads", "equipment": ["leg press machine"], "difficulty": 1, "imageUrl": ""},
     {"name": "barbell squat", "muscleGroup": "quads", "equipment": ["barbell", "squat rack"], "difficulty": 3, "imageUrl": ""},
     {"name": "leg extension", "muscleGroup": "quads", "equipment": ["leg extension machine"], "difficulty": 1, "imageUrl": ""},
-    {"name": "goblet squat", "muscleGroup": "quads", "equipment": ["dumbbell"], "difficulty": 2, "imageUrl": ""},
+    {"name": "goblet squat", "muscleGroup": "quads", "equipment": ["dumbbells"], "difficulty": 2, "imageUrl": ""},
     {"name": "lunges", "muscleGroup": "quads", "equipment": ["dumbbells"], "difficulty": 2, "imageUrl": ""},
     
     # Hamstrings
@@ -23,7 +23,7 @@ exercises = [
     {"name": "barbell row", "muscleGroup": "back", "equipment": ["barbell"], "difficulty": 2, "imageUrl": ""},
     {"name": "pull ups", "muscleGroup": "back", "equipment": ["pull up bar"], "difficulty": 3, "imageUrl": ""},
     {"name": "seated cable row", "muscleGroup": "back", "equipment": ["cable machine"], "difficulty": 1, "imageUrl": ""},
-    {"name": "dumbbell row", "muscleGroup": "back", "equipment": ["dumbbell", "bench"], "difficulty": 2, "imageUrl": ""},
+    {"name": "dumbbell row", "muscleGroup": "back", "equipment": ["dumbbells", "bench"], "difficulty": 2, "imageUrl": ""},
     
     # Shoulders
     {"name": "overhead press", "muscleGroup": "shoulders", "equipment": ["barbell"], "difficulty": 2, "imageUrl": ""},
@@ -41,7 +41,7 @@ exercises = [
     # Triceps
     {"name": "tricep pushdown", "muscleGroup": "triceps", "equipment": ["cable machine"], "difficulty": 1, "imageUrl": ""},
     {"name": "skull crushers", "muscleGroup": "triceps", "equipment": ["ez bar", "bench"], "difficulty": 2, "imageUrl": ""},
-    {"name": "overhead tricep extension", "muscleGroup": "triceps", "equipment": ["dumbbell"], "difficulty": 2, "imageUrl": ""},
+    {"name": "overhead tricep extension", "muscleGroup": "triceps", "equipment": ["dumbbells"], "difficulty": 2, "imageUrl": ""},
     {"name": "dips", "muscleGroup": "triceps", "equipment": ["dip bars"], "difficulty": 2, "imageUrl": ""},
     
     # Glutes

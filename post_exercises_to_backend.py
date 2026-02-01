@@ -1,4 +1,5 @@
 # code to push all the exercises in exercises.py to the backend
+#to run: python post_exercises_to_backend.py
 import requests
 from exercises import exercises
 
